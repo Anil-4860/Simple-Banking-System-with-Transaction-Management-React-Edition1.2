@@ -1,0 +1,8 @@
+const express = require('express');
+const router = express.Router();
+const { listTransactions, createTransaction } = require('../controllers/transactionController');
+
+router.get('/', listTransactions);
+router.post('/', createTransaction);
+
+module.exports = router;
